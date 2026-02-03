@@ -1706,7 +1706,10 @@ Generated on: ${new Date().toLocaleString()}
                             </SelectTrigger>
                             <SelectContent className="bg-slate-800 border-slate-700 text-white">
                               {bloodGroups.map((group) => (
-                                <SelectItem key={`blood-group-${group}`} value={group}>
+                                <SelectItem
+                                  key={`blood-group-${group}`}
+                                  value={group}
+                                >
                                   {group}
                                 </SelectItem>
                               ))}
