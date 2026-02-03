@@ -65,5 +65,8 @@ export function createServer() {
   app.use("/api/salary-records", salaryRecordsRouter);
   app.use("/api/system-assets", systemAssetsRouter);
 
+  // Clear data API (for development/testing)
+  app.use("/api/clear-data", clearDataRouter);
+
   return app;
 }
