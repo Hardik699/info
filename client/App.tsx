@@ -28,15 +28,18 @@ const queryClient = new QueryClient();
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
-      <Toaster />
-      <Sonner />
       <BrowserRouter>
+        <Toaster />
+        <Sonner />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/login" element={<Login />} />
           <Route path="/admin" element={<AdminDashboard />} />
           <Route path="/hr" element={<HRDashboard />} />
-          <Route path="/employee/:employeeId" element={<EmployeeDetailsPage />} />
+          <Route
+            path="/employee/:employeeId"
+            element={<EmployeeDetailsPage />}
+          />
           <Route path="/salary" element={<Salary />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/deshbord" element={<Dashboard />} />
