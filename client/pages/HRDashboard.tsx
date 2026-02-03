@@ -1536,7 +1536,7 @@ Generated on: ${new Date().toLocaleString()}
           </TabsList>
 
           {/* Add Employees Tab */}
-          <TabsContent value="employees" className="space-y-6">
+          <TabsContent key="content-employees" value="employees" className="space-y-6">
             <div className="grid grid-cols-1 gap-8">
               {/* Add Employee Form */}
               <Card className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
