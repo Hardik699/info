@@ -1233,7 +1233,6 @@ Generated on: ${new Date().toLocaleString()}
     { key: "experienceLetter", label: "Experience Letter", icon: FileText },
   ];
 
-
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-deep-900 via-blue-deep-800 to-slate-900">
       {/* Navigation */}
@@ -2212,7 +2211,9 @@ Generated on: ${new Date().toLocaleString()}
                         <SelectValue placeholder="Select department" />
                       </SelectTrigger>
                       <SelectContent className="bg-slate-800 border-slate-700 text-white">
-                        <SelectItem key="all-departments" value="all">All Departments</SelectItem>
+                        <SelectItem key="all-departments" value="all">
+                          All Departments
+                        </SelectItem>
                         {departments.map((dept) => (
                           <SelectItem key={dept.id} value={dept.name}>
                             {dept.name} (
