@@ -2296,7 +2296,7 @@ Generated on: ${new Date().toLocaleString()}
           </TabsContent>
 
           {/* Employee Details Tab */}
-          <TabsContent value="employee-details" className="space-y-6">
+          <TabsContent key="content-employee-details" value="employee-details" className="space-y-6">
             {/* Employee Filters */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
               {/* Status Filter */}
@@ -2740,7 +2740,7 @@ Generated on: ${new Date().toLocaleString()}
           </TabsContent>
 
           {/* Departments Tab */}
-          <TabsContent value="departments" className="space-y-6">
+          <TabsContent key="content-departments" value="departments" className="space-y-6">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {/* Add Department Form */}
               <Card className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
@@ -3025,7 +3025,7 @@ Generated on: ${new Date().toLocaleString()}
           </TabsContent>
 
           {/* Attendance Tab */}
-          <TabsContent value="attendance" className="space-y-6">
+          <TabsContent key="content-attendance" value="attendance" className="space-y-6">
             <Card className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
               <CardHeader>
                 <CardTitle className="text-white flex items-center space-x-2">
@@ -3057,7 +3057,7 @@ Generated on: ${new Date().toLocaleString()}
           </TabsContent>
 
           {/* Leave Requests Tab */}
-          <TabsContent value="leaves" className="space-y-6">
+          <TabsContent key="content-leaves" value="leaves" className="space-y-6">
             <Card className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
               <CardHeader>
                 <CardTitle className="text-white flex items-center space-x-2">
