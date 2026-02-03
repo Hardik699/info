@@ -2411,6 +2411,7 @@ Generated on: ${new Date().toLocaleString()}
                         </DropdownMenuTrigger>
                         <DropdownMenuContent className="bg-slate-800 border-slate-700">
                           <DropdownMenuItem
+                            key="export-csv"
                             onClick={() =>
                               exportToCSV(
                                 employees,
@@ -2424,6 +2425,7 @@ Generated on: ${new Date().toLocaleString()}
                             Export as CSV
                           </DropdownMenuItem>
                           <DropdownMenuItem
+                            key="export-excel"
                             onClick={() =>
                               exportToExcel(
                                 employees,
@@ -2437,6 +2439,7 @@ Generated on: ${new Date().toLocaleString()}
                             Export as Excel
                           </DropdownMenuItem>
                           <DropdownMenuItem
+                            key="export-dept-summary"
                             onClick={() =>
                               exportDepartmentSummary(
                                 employees,
