@@ -12,15 +12,25 @@ const router = Router();
 // Delete all data from all collections
 const clearAllData: RequestHandler = async (_req, res) => {
   try {
-    await Promise.all([
-      Employee.deleteMany({}),
-      Department.deleteMany({}),
-      Attendance.deleteMany({}),
-      LeaveRequest.deleteMany({}),
-      SalaryRecord.deleteMany({}),
-      ITAccount.deleteMany({}),
-      SystemAsset.deleteMany({}),
+    const results = await Promise.allSettled([
+      Employee.deleteMany({}).exec(),
+      Department.deleteMany({}).exec(),
+      Attendance.deleteMany({}).exec(),
+      LeaveRequest.deleteMany({}).exec(),
+      SalaryRecord.deleteMany({}).exec(),
+      ITAccount.deleteMany({}).exec(),
+      SystemAsset.deleteMany({}).exec(),
     ]);
+
+    const failed = results.filter((r) => r.status === "rejected");
+
+    if (failed.length > 0) {
+      return res.status(500).json({
+        success: false,
+        error: "Some collections failed to clear",
+        details: failed.map((f) => (f as PromiseRejectedResult).reason),
+      });
+    }
 
     res.json({
       success: true,
