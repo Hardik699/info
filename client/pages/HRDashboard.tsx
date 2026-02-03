@@ -2683,6 +2683,7 @@ Generated on: ${new Date().toLocaleString()}
                               </DropdownMenuTrigger>
                               <DropdownMenuContent className="bg-slate-800 border-slate-700 text-white">
                                 <DropdownMenuItem
+                                  key="view-details"
                                   onClick={() =>
                                     handleOpenEmployeeDetail(employee)
                                   }
@@ -2692,6 +2693,7 @@ Generated on: ${new Date().toLocaleString()}
                                   View Full Details
                                 </DropdownMenuItem>
                                 <DropdownMenuItem
+                                  key="copy-info"
                                   onClick={() => copyEmployeeInfo(employee)}
                                   className="cursor-pointer hover:bg-slate-700"
                                 >
@@ -2699,6 +2701,7 @@ Generated on: ${new Date().toLocaleString()}
                                   Copy Employee Info
                                 </DropdownMenuItem>
                                 <DropdownMenuItem
+                                  key="toggle-status"
                                   onClick={() =>
                                     handleToggleEmployeeStatus(employee.id)
                                   }
@@ -2717,6 +2720,7 @@ Generated on: ${new Date().toLocaleString()}
                                   )}
                                 </DropdownMenuItem>
                                 <DropdownMenuItem
+                                  key="delete-employee"
                                   onClick={() =>
                                     handleDeleteEmployee(employee.id)
                                   }
