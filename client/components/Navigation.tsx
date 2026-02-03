@@ -160,16 +160,26 @@ export default function AppNav() {
                     className="bg-slate-800 border-slate-700 text-white"
                     align="end"
                   >
-                    <DropdownMenuItem className="focus:bg-slate-700 cursor-pointer">
+                    <DropdownMenuItem
+                      key="profile"
+                      className="focus:bg-slate-700 cursor-pointer"
+                    >
                       <User className="h-4 w-4 mr-2" />
                       Profile
                     </DropdownMenuItem>
-                    <DropdownMenuItem className="focus:bg-slate-700 cursor-pointer">
+                    <DropdownMenuItem
+                      key="settings"
+                      className="focus:bg-slate-700 cursor-pointer"
+                    >
                       <Settings className="h-4 w-4 mr-2" />
                       Settings
                     </DropdownMenuItem>
-                    <DropdownMenuSeparator className="bg-slate-700" />
+                    <DropdownMenuSeparator
+                      key="separator"
+                      className="bg-slate-700"
+                    />
                     <DropdownMenuItem
+                      key="logout"
                       onClick={handleLogout}
                       className="focus:bg-red-600 cursor-pointer text-red-400 focus:text-white"
                     >

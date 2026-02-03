@@ -1706,7 +1706,10 @@ Generated on: ${new Date().toLocaleString()}
                             </SelectTrigger>
                             <SelectContent className="bg-slate-800 border-slate-700 text-white">
                               {bloodGroups.map((group) => (
-                                <SelectItem key={group} value={group}>
+                                <SelectItem
+                                  key={`blood-group-${group}`}
+                                  value={group}
+                                >
                                   {group}
                                 </SelectItem>
                               ))}
@@ -2411,6 +2414,7 @@ Generated on: ${new Date().toLocaleString()}
                         </DropdownMenuTrigger>
                         <DropdownMenuContent className="bg-slate-800 border-slate-700">
                           <DropdownMenuItem
+                            key="export-csv"
                             onClick={() =>
                               exportToCSV(
                                 employees,
@@ -2424,6 +2428,7 @@ Generated on: ${new Date().toLocaleString()}
                             Export as CSV
                           </DropdownMenuItem>
                           <DropdownMenuItem
+                            key="export-excel"
                             onClick={() =>
                               exportToExcel(
                                 employees,
@@ -2437,6 +2442,7 @@ Generated on: ${new Date().toLocaleString()}
                             Export as Excel
                           </DropdownMenuItem>
                           <DropdownMenuItem
+                            key="export-dept-summary"
                             onClick={() =>
                               exportDepartmentSummary(
                                 employees,
@@ -2680,6 +2686,7 @@ Generated on: ${new Date().toLocaleString()}
                               </DropdownMenuTrigger>
                               <DropdownMenuContent className="bg-slate-800 border-slate-700 text-white">
                                 <DropdownMenuItem
+                                  key="view-details"
                                   onClick={() =>
                                     handleOpenEmployeeDetail(employee)
                                   }
@@ -2689,6 +2696,7 @@ Generated on: ${new Date().toLocaleString()}
                                   View Full Details
                                 </DropdownMenuItem>
                                 <DropdownMenuItem
+                                  key="copy-info"
                                   onClick={() => copyEmployeeInfo(employee)}
                                   className="cursor-pointer hover:bg-slate-700"
                                 >
@@ -2696,6 +2704,7 @@ Generated on: ${new Date().toLocaleString()}
                                   Copy Employee Info
                                 </DropdownMenuItem>
                                 <DropdownMenuItem
+                                  key="toggle-status"
                                   onClick={() =>
                                     handleToggleEmployeeStatus(employee.id)
                                   }
@@ -2714,6 +2723,7 @@ Generated on: ${new Date().toLocaleString()}
                                   )}
                                 </DropdownMenuItem>
                                 <DropdownMenuItem
+                                  key="delete-employee"
                                   onClick={() =>
                                     handleDeleteEmployee(employee.id)
                                   }
