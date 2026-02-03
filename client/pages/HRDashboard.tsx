@@ -1494,6 +1494,7 @@ Generated on: ${new Date().toLocaleString()}
         >
           <TabsList className="grid w-full grid-cols-5 bg-slate-800/50 border border-slate-700">
             <TabsTrigger
+              key="tab-employees"
               value="employees"
               className="data-[state=active]:bg-blue-500 data-[state=active]:text-white"
             >
@@ -1501,6 +1502,7 @@ Generated on: ${new Date().toLocaleString()}
               Add Employee
             </TabsTrigger>
             <TabsTrigger
+              key="tab-employee-details"
               value="employee-details"
               className="data-[state=active]:bg-blue-500 data-[state=active]:text-white"
             >
@@ -1508,6 +1510,7 @@ Generated on: ${new Date().toLocaleString()}
               Employee Details
             </TabsTrigger>
             <TabsTrigger
+              key="tab-departments"
               value="departments"
               className="data-[state=active]:bg-blue-500 data-[state=active]:text-white"
             >
@@ -1515,6 +1518,7 @@ Generated on: ${new Date().toLocaleString()}
               Departments
             </TabsTrigger>
             <TabsTrigger
+              key="tab-attendance"
               value="attendance"
               className="data-[state=active]:bg-blue-500 data-[state=active]:text-white"
             >
@@ -1522,6 +1526,7 @@ Generated on: ${new Date().toLocaleString()}
               Attendance
             </TabsTrigger>
             <TabsTrigger
+              key="tab-leaves"
               value="leaves"
               className="data-[state=active]:bg-blue-500 data-[state=active]:text-white"
             >
