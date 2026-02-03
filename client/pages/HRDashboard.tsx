@@ -1418,7 +1418,7 @@ Generated on: ${new Date().toLocaleString()}
 
         {/* Statistics Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
-          <Card key="total-employees" className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
+          <Card className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -1434,7 +1434,7 @@ Generated on: ${new Date().toLocaleString()}
             </CardContent>
           </Card>
 
-          <Card key="departments" className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
+          <Card className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -1450,7 +1450,7 @@ Generated on: ${new Date().toLocaleString()}
             </CardContent>
           </Card>
 
-          <Card key="active-employees" className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
+          <Card className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
@@ -1466,7 +1466,7 @@ Generated on: ${new Date().toLocaleString()}
             </CardContent>
           </Card>
 
-          <Card key="inactive-employees" className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
+          <Card className="bg-slate-900/50 border-slate-700 backdrop-blur-sm">
             <CardContent className="p-6">
               <div className="flex items-center justify-between">
                 <div>
